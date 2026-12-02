@@ -1,0 +1,44 @@
+
+--------------------------{ IN PROGRAM.CS }------------------------------------------------------------------
+using WindowsFormsApp2;
+using INTERNAL_X_CHEAT;
+
+        static void Main()
+        {
+            AntiDebug.CheckProtection();
+            AntiDebug.CheckProtection(); // 👈 Run protection at startup
+                                         // 🔐 Anti Crack Check
+            string detectedName = AntiCrack.GetDetectedName();
+
+            if (detectedName != null)
+            {
+                MessageBox.Show(
+                    "Suspicious file detected: " + detectedName +
+                    "\nApplication will close.",
+                    "Security Alert",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+
+                Environment.Exit(0);
+                return;
+            }
+
+
+
+            AntiDllInjection.CheckAndReportDebugger(); // 👈 yahan call karo
+
+
+
+-----------------------------------{ FOR EXE HASH CODE }-----------------------------------------------------------
+
+🔹 Using PowerShell (Windows)
+🔹 Type This Command In PowerShell
+🔹 Command: Get-FileHash "C:\Path\To\YourApp.exe" -Algorithm SHA256         
+
+
+🔹 This will output something like:
+
+Code
+Algorithm : SHA256
+Hash      : 3A7F5C9E56GJSUR92AJHRUHA4... (long string) -(THIS IS YOUR EXE HASH CODE)
+Path      : C:\Path\To\YourApp.exe
