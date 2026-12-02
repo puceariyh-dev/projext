@@ -1,0 +1,19 @@
+﻿G:\Avs\1vs\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\obj\Release\) contains files shared from another project (Inject.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  main.cpp
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(455,18): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(455,35): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(526,18): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(526,35): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(592,18): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(592,35): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(760,60): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(830,20): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(851,72): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(851,50): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(855,75): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(855,51): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(1109,37): error C2039: 'IsVersionUpdateAvailable': is not a member of 'Injector'
+      G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\Injection.h(23,11):
+      see declaration of 'Injector'
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(1109,37): error C3861: 'IsVersionUpdateAvailable': identifier not found

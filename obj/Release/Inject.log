@@ -1,0 +1,50 @@
+﻿G:\Avs\1vs\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: The intermediate directory (G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\obj\Release\) contains files shared from another project (SysHelper.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  main.cpp
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(18,21): error C3861: 'FindAnyEmulatorPid': identifier not found
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(32,35): error C3861: 'SearchBytes': identifier not found
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(32,50): error C2065: 'PatLen': undeclared identifier
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(32,58): error C3861: 'PatchBytes': identifier not found
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(32,72): error C2065: 'PatLen': undeclared identifier
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(32,19): error C3861: 'FindAndPatch': identifier not found
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(41,21): error C3861: 'FindAnyEmulatorPid': identifier not found
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(55,35): error C3861: 'PatchBytes': identifier not found
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(55,49): error C2065: 'PatLen': undeclared identifier
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(55,57): error C3861: 'SearchBytes': identifier not found
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(55,72): error C2065: 'PatLen': undeclared identifier
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\include\GuestReset.h(55,19): error C3861: 'FindAndPatch': identifier not found
+  (compiling source file 'src/main.cpp')
+  
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(453,18): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(453,35): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(524,18): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(524,35): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(590,18): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(590,35): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(758,60): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(828,20): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(849,72): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(849,50): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(853,75): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
+G:\c++ 2026\New folder\injetaer2\REDX_Injector_Updated\src\main.cpp(853,51): warning C4244: 'argument': conversion from 'LONG' to 'float', possible loss of data
